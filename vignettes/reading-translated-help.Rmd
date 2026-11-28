@@ -104,12 +104,15 @@ if (requireNamespace("rdlocal", quietly = TRUE)) {
 }
 ```
 
-To see the help page in the original language, change your language to a language with no translation installed (the default is `"en"`):
+To see the original help page without changing the session language, turn off
+help translation and open the page again:
 
 ```{r}
-Sys.setLanguage("en")
+set_help_translation(FALSE)
 ?gsocproposal::greet
 ```
+
+Use `set_help_translation(TRUE)` to re-enable translated help pages.
 
 ## Troubleshooting
 
