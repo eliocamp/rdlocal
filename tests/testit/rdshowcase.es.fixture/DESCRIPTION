@@ -1,0 +1,8 @@
+Package: rdshowcase.es.fixture
+Title: Spanish Help Test Fixture
+Version: 0.0.1
+Authors@R: person("rdlocal", "Contributors", email = "test@example.org", role = c("aut", "cre"))
+Description: Provides a Spanish translation for one help page in rdshowcase.
+License: GPL-3
+Translates: rdshowcase
+Language: es
