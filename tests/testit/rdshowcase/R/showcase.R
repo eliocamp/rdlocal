@@ -9,14 +9,14 @@
 #' package environment \pkgenv{} at \strong{install time}:
 #'
 #' Deadline: \Sexpr[results=text,stage=install]{
-#'   as.character(gsocproposal:::.pkg_env$deadline)
+#'   as.character(rdshowcase:::.pkg_env$deadline)
 #' }
 #'
 #' When you view this help page, the following message is computed \emph{live} at
 #' \strong{render time}:
 #'
 #' \Sexpr[results=text,stage=render]{
-#'   dl        <- gsocproposal:::.pkg_env$deadline
+#'   dl        <- rdshowcase:::.pkg_env$deadline
 #'   days_left <- as.integer(dl - Sys.Date())
 #'   if (days_left > 0) {
 #'     paste0("The deadline is in ", days_left, " day(s).")
@@ -33,7 +33,7 @@
 #'
 #' \subsection{Inline text markup}{
 #' Emphasis with \emph{emph}, \strong{strong}, and \bold{bold}. Code and objects:
-#' \code{submit_proposal()}, a variable \var{deadline}, a package \pkg{gsocproposal},
+#' \code{submit_proposal()}, a variable \var{deadline}, a package \pkg{rdshowcase},
 #' a file \file{R/globals.R}, an option \option{--no-save}, an environment variable
 #' \env{LANGUAGE}, a command \command{R CMD INSTALL}, and a keystroke \kbd{Ctrl+C}.
 #' Quotations: \sQuote{single} and \dQuote{double}; a definition \dfn{Sexpr}; an
